@@ -1,0 +1,50 @@
+{
+  "name": "pdf-viewer-react-minimal",
+  "version": "0.1.0",
+  "description": "Headless React PDF viewer on pdf.js: lazy page rendering, zoom, fit-to-width, rotation, page navigation, and search matching. Ships no CSS.",
+  "license": "MIT",
+  "author": "Justin Are",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "peerDependencies": {
+    "pdfjs-dist": ">=6.2.108 <7",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "keywords": [
+    "pdf",
+    "pdfjs",
+    "react",
+    "viewer",
+    "headless"
+  ],
+  "repository": "https://github.com/jare20895/pdf-viewer-react-minimal",
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.5",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "jsdom": "^25.0.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.0"
+  }
+}
