@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: pdf-viewer-react-minimal
+abstract: "Minimal, zero-styling React PDF viewer wrapping PDF.js with page navigation, zoom, text selection, and lazy page rendering"
+authors:
+  - name: "jare20895"
+license: MIT
+repository-code: https://github.com/jare20895/pdf-viewer-react-minimal
